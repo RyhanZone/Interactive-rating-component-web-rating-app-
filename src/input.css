@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@layer utilities{
+    .frist-section{
+        display: flex;
+        flex-direction: column;
+        height: 520px;
+        width: 520px;
+        background: linear-gradient(151deg ,#2d3344 , #171E28);
+        border-radius: 50px
+    }
+    .second-section{
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+        height: 520px;
+        width: 520px;
+        background: linear-gradient(151deg ,#2d3344 , #171E28);
+        border-radius: 50px
+    }
+    .text-section{
+padding: 10px 12px;
+    border-radius: 50px;
+    background-color: #151a208f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: orange;
+    font-weight: 700;
+    }
+    .rating-child{
+        height: 60px;
+        width: 60px;
+        border-radius: 50%;
+        background-color: #272E38;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: gray;
+        font-size: 19px;
+        font-weight: 700;
+    }
+    .rating-child-active{
+        height: 60px; 
+        width: 60px; 
+        border-radius: 10%; 
+        background-color: #fff; 
+        display: flex; 
+        justify-content: center; 
+        align-items: center; 
+        color: #171E28; 
+        font-size: 19px; 
+        font-weight: 700;
+    }
+}
